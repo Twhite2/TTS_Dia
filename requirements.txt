@@ -1,0 +1,9 @@
+torch
+torchvision
+torchaudio
+fastapi
+uvicorn
+gradio
+numpy
+pydub
+python-multipart
